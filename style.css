@@ -1,0 +1,80 @@
+/* --- CSS Boilerplate --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "child1 child2 child3"
+                         "child1 child4 child5"
+                         "child6 child6 child5";
+    gap: 20px;
+    padding: 10px;
+}
+#child1{
+    border-radius: 10px;
+    background-image: url(https://images.unsplash.com/photo-1598038990523-32bcaa29f679?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    background-color: red;
+    grid-area: child1;
+    box-shadow: 5px 5px 15px white;
+}
+#child2{
+    background-image: url(https://images.unsplash.com/photo-1613208602577-50fd21015cca?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    border-radius: 10px;
+    background-color: red;
+    grid-area: child2;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 5px 5px 15px white;
+}
+#child3{
+    background-image: url(https://images.unsplash.com/photo-1738569594383-d7d6516eb42f?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    border-radius: 10px;
+    background-color: red;
+    grid-area: child3;
+    background-size: cover;
+    background-position: 10%;
+    box-shadow: 5px 5px 15px white;
+}
+#child4{
+    background-image: url(https://images.unsplash.com/photo-1690988108971-7368507be845?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    border-radius: 10px;
+    background-color: red;
+    grid-area: child4;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 5px 5px 15px white;
+}
+#child5{
+    background-image: url(https://images.unsplash.com/photo-1649301846563-af560c734604?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    border-radius: 10px;
+    background-color: red;
+    grid-area: child5;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 5px 5px 15px white;
+}
+#child6{
+    background-image: url(https://media.istockphoto.com/id/2098434340/photo/soda-coke-dark-beer-pouring-from-bottle-into-glass-against-black-background.jpg?s=2048x2048&w=is&k=20&c=4qrT8REN7fXFqFFApmjDjRQ_fbXEtoTN4Ugn_CZUBdc=);
+    border-radius: 10px;
+    background-color: red;
+    grid-area: child6;
+    background-size: cover;
+    background-position: top;
+    box-shadow: 5px 5px 15px white;
+}
+
